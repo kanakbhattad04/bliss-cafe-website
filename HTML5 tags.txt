@@ -1,0 +1,72 @@
+HTML5 new tags
+
+1) article  tag - creates a container on the main page
+<article>.......</article>
+<h2>........</h2> (works only for h2-h6)
+
+2)section tag - 
+<section>.....</section>
+<p>......</p>
+
+3)header and footer 
+<section>
+<header><h1>.......</h1></header>
+</section>
+<section>
+<footer><p>.....</p></footer>
+</section>
+
+5)details- hide main portion and shows summary part
+<details>
+<summmary> Batch B3 </summary>
+<p>Good</p>
+</details>
+
+6)nav tag - converts into hyperlink 
+
+7) audio tag -
+<audio controls >
+<source src="song.mp3"type="audio/mp3">
+</audio> 
+{uses ogg,mp3,AAC ; controls is used to control the audio acc to users need}
+
+8) video tag -
+<video controls >
+<source src="song.mp4" type="video/mp4>
+</video>
+{extensions : mp4 , ogg,webM}
+
+que : what is webM , AAc ?
+
+9)iframe- 
+<iframe src="URL"></iframe>
+
+
+CSS and its type :
+1> inline 2> internal 3>external 
+
+CSS ka code style tag ke andar aata hy 
+
+css animination 
+keyframes
+animation-name
+animation-delay : 6sec;
+animation-delay : 106 sec;
+animation-direction :normal;
+animation-itration count : 5;
+animation-timing-function :ease;
+
+
+{
+animation:abc;
+animation:duration:10s;
+animation:timining-function:ease;
+animation:delay:28:
+animation-itration-c:infinite;
+animation-direction:normal;
+}
+{animation:abc 104 ease 25 infinite normal}
+ 
+this formate is use to make the code short if any of the term is missing then represent it by 0 
+if not the code will not work 
+
